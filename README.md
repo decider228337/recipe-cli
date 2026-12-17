@@ -207,11 +207,18 @@ python -m unittest discover tests -v
 
 ### История Git
 
-После выполнения этапа Git сюда необходимо добавить вывод команды:
-
-```bash
-git log --graph --oneline --all
-```
+* 9695634 (HEAD -> main, origin/main) docs: update README with repository information
+*   fbf6a52 merge: integrate CLI branch
+|\
+| * 95b83cb (origin/feature/cli, feature/cli) data: add sample recipe ingredients
+| * 0fa0845 feat: add CLI application with argparse
+|/
+*   bf791fb merge: integrate refactoring branch
+|\
+| * 7a7bb02 (origin/feature/refactoring, feature/refactoring) test: add unit tests for recipe modules
+| * 5fdca11 refactor: organize recipe logic into package modules
+|/
+* b5a7f28 chore: initialize project configuration
 
 ## Автор
 
