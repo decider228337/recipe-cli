@@ -2,6 +2,8 @@
 
 Консольное приложение для обработки ингредиентов рецептов с помощью фабрик-замыканий и конвейера операций.
 
+**GitHub:** https://github.com/decider228337/recipe-cli
+
 ## 1. Описание проекта
 
 **Recipe CLI** — CLI-приложение на Python, позволяющее обрабатывать списки ингредиентов, анализировать рецепты и получать статистику.
@@ -74,7 +76,7 @@ recipe-cli/
 Клонировать репозиторий:
 
 ```bash
-git clone https://github.com/<username>/recipe-cli.git
+git clone https://github.com/decider228337/recipe-cli.git
 cd recipe-cli
 ```
 
