@@ -197,7 +197,7 @@ python -m unittest discover tests -v
 
 ```text
 [2026-12-17 09:02:10] [INFO] Запуск приложения версии 1.0.0
-[2026-12-17 09:02:10] [INFO] Аргументы запуска: Namespace(...)
+[2026-12-17 09:02:10] [INFO] Аргументы запуска: Namespace(input='data/empty.txt', output='data/output.txt', mode='process', verbose=False, thickness=None, sauce=None, temperature=None)
 [2026-12-17 09:02:10] [INFO] Загружен файл: data/empty.txt (0 ингредиентов)
 [2026-12-17 09:02:10] [WARNING] Входной файл пуст.
 [2026-12-17 09:02:10] [WARNING] Параметры обработки не заданы.
